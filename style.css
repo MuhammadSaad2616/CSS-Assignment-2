@@ -89,3 +89,9 @@ a:focus{
     outline: 2px solid red
     
 }
+
+h3{
+    font-size: 40px;
+    font-style: italic;
+    
+}
